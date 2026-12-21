@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>হাফ ভাড়া — half-fare-bd</title>
+<meta name="description" content="Open it on the bus: does student half fare apply right now, and exactly how much to hand over. No typing, works offline.">
+<link rel="stylesheet" href="styles.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title">হাফ ভাড়া</h1>
+    <button id="lang" type="button">English</button>
+  </header>
+
+  <section id="now" aria-live="polite">
+    <p id="now-state"></p>
+    <p id="now-rule"></p>
+    <p id="now-source" class="small"></p>
+  </section>
+
+  <section>
+    <h2 id="fare-heading"></h2>
+    <div id="presets" role="group"></div>
+    <div id="result" aria-live="polite"></div>
+  </section>
+
+  <button id="show-card" type="button"></button>
+  <p id="safety" class="small"></p>
+</main>
+
+<section id="card" hidden aria-live="polite">
+  <p id="card-text"></p>
+  <p id="card-amount"></p>
+  <button id="close-card" type="button">বন্ধ করুন / Close</button>
+</section>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
